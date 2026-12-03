@@ -89,5 +89,4 @@ function processFile(string $filename): int
 echo "Example Result: ".processFile('example.txt')."\n";
 echo "Input Result: ".processFile('input.txt')."\n";
 
-
-
+// Your puzzle answer was 16309368.
